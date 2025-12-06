@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .mode-sombre {
+        background-color: #212529;
+        color: #ffffff;
+      }
+    </style>
+    <title>Portfolio</title>
+  </head>
+
+  <body class="d-flex flex-column align-items-center justify-content-center min-vh-100 text-center">
+    <!-- En-tête / Titre du site -->
+    <h1>Portfolio de Phanuel</h1>
+
+    <p>Je m'appelle Phanuel, développeur web freelance.</p>
+
+    <!-- Navigation / Boutons principaux -->
+    <div class="d-grid gap-2 d-md-block">
+      <button id="monBouton" class="btn btn-primary" type="button">🌙/☀️</button>
+    </div>
+
+   
+
+    <!-- Carte profil -->
+    <div class="container mt-5">
+      <div class="card mx-auto" style="width: 18rem;">
+        <img src="AAP-Rocky-LiveLoveAAP.jpg" class="card-img-top" alt="Photo de profil">
+
+        <div class="card-body">
+          <h5 class="card-title">Phanuel</h5>
+          <p class="card-text">Développeur Web Freelance. Je construis des sites modernes et interactifs.</p>
+          <div class="mb-3">
+        <span class="badge text-bg-secondary">HTML</span>
+        <span class="badge text-bg-secondary">CSS</span>
+        <span class="badge text-bg-warning">JavaScript</span>
+        <span class="badge text-bg-info">Bootstrap</span>
+        </div>
+          <a href="#contact" class="btn btn-primary">Me contacter</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulaire -->
+
+    <div id="contact" class="container mt-5 mb-5" style="max-width: 500px;">
+      <div class="card p-4">
+        <h3 class="mb-3">Me Contacter</h3>
+        <form action="https://formspree.io/f/xyzrpqgz" method="POST">
+           <div class="mb-3">
+            <label for="email" class="form-label text-start d-block">Ton Email</label>
+            <input type="email" name="email" class="form-control" id="email" placeholder="nom@exemple.com" required>
+           </div>
+
+           <div class="mb-3">
+            <label for="message" class="form-label text-start d-block">Ton Message</label>
+            <textarea name="message" class="form-control" id="message" rows="3" placeholder="Écris ton message ici..." required></textarea>
+           </div>
+
+           <div class="d-grid">
+            <button type="submit" class="btn btn-primary">Envoyer le message 🚀 </button>
+           </div>
+
+        </form>
+      </div>
+    </div>
+    
+
+    <!-- Script principal : comportement du bouton (voir `script.js`) -->
+    <script src="script.js"></script>
+  </body>
+</html>
